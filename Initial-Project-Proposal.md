@@ -8,9 +8,9 @@ Very simple but very useful. From a company standard it has everything they look
 I have friend in town that owns a groom shop and she has to have someone schedule appointments and call people to pick up their pets and they never know all of the dogs info,point being she would use it.
 
 Tasks
-1. front end design- design the home page to tell people about the project, customer portal design and the dog groomer pet info page .
+1. Front End Design- design the home page to tell people about the project, customer portal design and the dog groomer pet info page.
 2. message service via Twilio or whatever.-Integrate with a message service to send pick up dog message and 2 step verification
-3.E mail service via sendgrid or whatever-Email confirmation and dog pick up e mail
+3.E-mail service via sendgrid or whatever-Email confirmation and dog pick up e mail
 4. Appointment scheduling integration- some sort of appoinment scheduling interface for users to schedule a time and the groomers to enter the available appointment times.
 5. Monetization via Stripe of whatever.- so people can pay for 1 of 3 packages
 6. Crud operations for entering dog and customer info- creation of poco classes for the customer information, including the pet info and creation, and updating the database to store the info.
