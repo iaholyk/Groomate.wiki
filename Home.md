@@ -1,3 +1,3 @@
-# Welcome to the social-butterfly wiki!
+# Welcome to the Groomate wiki!
 ## Wireframes
 ## User Stories
