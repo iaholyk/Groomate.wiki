@@ -14,8 +14,7 @@ Tasks
 4. Appointment scheduling integration- some sort of appoinment scheduling interface for users to schedule a time and the groomers to enter the available appointment times.
 5. Monetization via Stripe of whatever.- so people can pay for 1 of 3 packages
 6. Crud operations for entering dog and customer info- creation of poco classes for the customer information, including the pet info and creation, and updating the database to store the info.
-7, OAuth-create facebook,twitter,and google dev pages for OAuth flow and allow social media log in and registration.
-8.Design the 3 packages- groomers can choose their own its just for demo purposes. I mean like a doggie bath for 20.00 or a doggie bath and nial trim for 25$ that kind of deal
+7. OAuth-create facebook,twitter,and google dev pages for OAuth flow and allow social media log in and registration.8.Design the 3 packages- groomers can choose their own its just for demo purposes. I mean like a doggie bath for 20.00 or a doggie bath and nial trim for 25$ that kind of deal
 9. Tier package design- So Groomers can pick from o couple different packages including different features i.e gold package with text messaging, silver with email and so on.
 10. Logo design, name and slogan
 11. SEO and meta data for facebook and twitter sharing, rich snippets and structered data. (edited)
